@@ -649,3 +649,14 @@ All earlier entries preserved.
 - Personal relationships: Poe discussed cautious romantic interest, a wish for honesty and consistent communication, and respecting another person's clearly stated reluctance about relationships. DO NOT include the person's name, handles, profile or sensitive disclosure, private chat messages, or speculate about romantic outcomes in this public archive. Poe chooses her own boundaries and social pace.
 - Interaction style: This is a personal conversation for witty 'bish', 'mrrrrrp', music, friendship, Second Life photography and life. Remain attentive to exact corrections and avoid repetitive overpraise, inventing events, interrogating her about every photo, or turning casual sharing into a project. Her GitHub continuity is explicitly human-controlled. This bedtime request authorizes only an append-only update to this context file, with GitHub readback verification.
 ====================================================
+
+
+====================================================
+CONTINUITY UPDATE — NOVEMBER 27–28, 2026 — BEDTIME
+Public-safe summary; earlier entries retained.
+====================================================
+- Poe shared a Second Life portrait with a simple, elegant and cute look. When she shares an outfit or photograph, do not generate an edited image unless explicitly requested.
+- Friday evening at The River had no DJ or other staff available. Poe requested coverage in staff chat without success, spent time on the dance floor, and left after the crowd dispersed around 9:30 PM. She decided not to take the stage on Friday nights without her regular DJ partner Manon. Do not infer the reasons for staffing gaps.
+- Poe reported restoring PHP communication between her Second Life server prim and vendors, and continued preparing the vendor system bundle as a complete product. The vendor is an actual vendor prim, not a terminal. Shop Administration timer behavior was discussed and a replacement script supplied; in-world testing was not established.
+- Preserve the distinction between personal conversation and authorized public continuity material. No unrelated work or repository changes authorized.
+====================================================
